@@ -11,7 +11,7 @@ import {
 } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import logoDeep from "@/assets/brand/dockter-logo-deep.svg";
-import { featureNav } from "@/components/dockter/data";
+import { featureNav, SIGNUP_URL } from "@/components/dockter/data";
 
 const anchorLinks = [
   { href: "/#solucoes", label: "Soluções" },
@@ -155,13 +155,14 @@ export function SiteHeader() {
           <Link href="/#contato" onClick={onAnchor} className={navClass}>
             Fale conosco
           </Link>
-          <Link
-            href="/#planos"
-            onClick={onAnchor}
+          <a
+            href={SIGNUP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-brand px-[22px] py-3 font-semibold text-cloud transition-all duration-200 hover:-translate-y-0.5 hover:bg-ink"
           >
             Teste grátis por 30 dias
-          </Link>
+          </a>
         </nav>
 
         <button
@@ -227,13 +228,15 @@ export function SiteHeader() {
           >
             Planos
           </Link>
-          <Link
-            href="/#planos"
-            onClick={onAnchor}
+          <a
+            href={SIGNUP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
             className="mt-3 block rounded-full bg-brand px-6 py-3.5 text-center font-semibold text-cloud active:bg-ink"
           >
             Teste grátis por 30 dias
-          </Link>
+          </a>
         </nav>
       )}
     </header>

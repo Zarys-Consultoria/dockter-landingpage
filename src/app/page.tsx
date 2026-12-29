@@ -13,6 +13,7 @@ import {
   launchFeatures,
   soonFeatures,
 } from "@/components/dockter/homeData";
+import { SIGNUP_URL } from "@/components/dockter/data";
 import heroMedica from "@/assets/photos/hero-medica-notebook.png";
 import appCelular from "@/assets/photos/app-celular.webp";
 import medicoNotebook from "@/assets/photos/medico-notebook.jpg";
@@ -43,7 +44,7 @@ export default function Home() {
               conectados para você acompanhar a sua prática médica com clareza.
             </p>
             <div className="flex flex-wrap gap-3 pt-1.5">
-              <CTA href="#planos" variant="light">
+              <CTA href={SIGNUP_URL} variant="light" external>
                 Teste grátis por 30 dias
               </CTA>
               <CTA href="#contato" variant="outlineLight">

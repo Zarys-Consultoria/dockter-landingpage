@@ -10,6 +10,7 @@ export const INSTAGRAM_URL = "https://www.instagram.com/dockter.com.br/";
 export const YOUTUBE_URL =
   "https://youtube.com/@dockterflow?si=vcV1o_ipVcquDBCW";
 export const CONTACT_EMAIL = "contato@dockter.com.br";
+export const SIGNUP_URL = "https://app.dockter.com.br/cadastro";
 
 export type FeatureRoute =
   "/agenda-e-plantoes" | "/prontuario" | "/receituario" | "/financeiro";
