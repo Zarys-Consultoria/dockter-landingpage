@@ -11,6 +11,7 @@ export const YOUTUBE_URL =
   "https://youtube.com/@dockterflow?si=vcV1o_ipVcquDBCW";
 export const CONTACT_EMAIL = "contato@dockter.com.br";
 export const SIGNUP_URL = "https://app.dockter.com.br/cadastro";
+export const LOGIN_URL = "https://app.dockter.com.br/app/dashboard";
 
 export type FeatureRoute =
   "/agenda-e-plantoes" | "/prontuario" | "/receituario" | "/financeiro";

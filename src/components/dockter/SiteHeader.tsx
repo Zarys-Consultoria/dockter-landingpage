@@ -11,7 +11,7 @@ import {
 } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import logoDeep from "@/assets/brand/dockter-logo-deep.svg";
-import { featureNav, SIGNUP_URL } from "@/components/dockter/data";
+import { featureNav, LOGIN_URL, SIGNUP_URL } from "@/components/dockter/data";
 
 const anchorLinks = [
   { href: "/#solucoes", label: "Soluções" },
@@ -156,12 +156,20 @@ export function SiteHeader() {
             Fale conosco
           </Link>
           <a
+            href={LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border-[1.5px] border-brand px-[22px] py-[10.5px] font-semibold text-brand transition-all duration-200 hover:-translate-y-0.5 hover:bg-brand hover:text-cloud"
+          >
+            Entrar
+          </a>
+          <a
             href={SIGNUP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-brand px-[22px] py-3 font-semibold text-cloud transition-all duration-200 hover:-translate-y-0.5 hover:bg-ink"
           >
-            Teste grátis por 30 dias
+            Teste grátis
           </a>
         </nav>
 
@@ -229,13 +237,22 @@ export function SiteHeader() {
             Planos
           </Link>
           <a
+            href={LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
+            className="mt-3 block rounded-full border-[1.5px] border-brand px-6 py-[13px] text-center font-semibold text-brand active:bg-ice"
+          >
+            Entrar
+          </a>
+          <a
             href={SIGNUP_URL}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
-            className="mt-3 block rounded-full bg-brand px-6 py-3.5 text-center font-semibold text-cloud active:bg-ink"
+            className="mt-2 block rounded-full bg-brand px-6 py-3.5 text-center font-semibold text-cloud active:bg-ink"
           >
-            Teste grátis por 30 dias
+            Teste grátis
           </a>
         </nav>
       )}
