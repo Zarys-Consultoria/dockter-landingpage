@@ -7,7 +7,7 @@ import { ContactSection } from "@/components/dockter/ContactSection";
 import { Reveal } from "@/components/dockter/Reveal";
 import { CTA, Eyebrow, Arc } from "@/components/dockter/ui";
 import { ReceitaDemo, EvolucaoDemo } from "@/components/dockter/demos";
-import { featureNav, type FeatureRoute } from "@/components/dockter/data";
+import { featureNav, SIGNUP_URL, type FeatureRoute } from "@/components/dockter/data";
 
 export type MudaCard = {
   icon: LucideIcon;
@@ -148,7 +148,7 @@ export function FeaturePage({ config }: { config: FeatureConfig }) {
               {config.intro}
             </p>
             <div className="flex flex-wrap gap-3 pt-1.5">
-              <CTA href="/planos" variant="light">
+              <CTA href={SIGNUP_URL} variant="light" external>
                 Teste grátis por 30 dias
               </CTA>
               <CTA href="#contato" variant="outlineLight">

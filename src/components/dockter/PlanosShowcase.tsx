@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Check, Plus } from "lucide-react";
-import { plans } from "@/components/dockter/data";
+import { plans, SIGNUP_URL } from "@/components/dockter/data";
 
 export const SELECT_PLAN_EVENT = "dockter:select-plan";
 
@@ -78,8 +78,9 @@ export function PlanosShowcase() {
               </p>
             </div>
             <a
-              href="#contato"
-              onClick={() => choose(plan.name)}
+              href={SIGNUP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className={`rounded-full border-[1.5px] px-5 py-[15px] text-center text-base font-semibold transition-colors ${
                 plan.featured
                   ? "border-brand bg-brand text-cloud hover:bg-ink hover:border-ink"
